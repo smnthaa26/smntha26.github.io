@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Conceptos de Programación</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #348234, #348234);
+      color: #fff;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 3em;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: rgba(0, 0, 0, 0.3);
+      border-radius: 12px;
+      padding: 20px;
+      width: 300px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card i {
+      font-size: 2.5em;
+      margin-bottom: 15px;
+      color: #f1c40f;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .card p {
+      color: #ddd;
+      font-size: 0.95em;
+      line-height: 1.4em;
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Conceptos Clave de Programación</h1>
+
+  <div class="container">
+    <div class="card">
+      <i class="fas fa-box"></i>
+      <h3>Variables</h3>
+      <p>Una variable es un espacio en la memoria donde se guarda un valor. Por ejemplo: <code>x = 5</code>.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-code-branch"></i>
+      <h3>Condicionales</h3>
+      <p>Permiten ejecutar acciones diferentes según condiciones. Ejemplo: <code>if (edad >= 18)</code>.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-repeat"></i>
+      <h3>Bucles</h3>
+      <p>Repite instrucciones mientras se cumpla una condición. Ejemplo: <code>for, while</code>.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-cogs"></i>
+      <h3>Funciones</h3>
+      <p>Bloques de código reutilizable que realizan una tarea específica. Ejemplo: <code>function saludar()</code>.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-layer-group"></i>
+      <h3>Arreglos</h3>
+      <p>Estructuras que almacenan múltiples valores. Ejemplo: <code>let frutas = ["manzana", "pera"]</code>.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-random"></i>
+      <h3>Algoritmos</h3>
+      <p>Conjunto de pasos ordenados para resolver un problema o realizar una tarea.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-bug"></i>
+      <h3>Depuración</h3>
+      <p>Proceso de encontrar y corregir errores (bugs) en el código.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-file-code"></i>
+      <h3>Lenguajes</h3>
+      <p>Los lenguajes como Python, JavaScript o C++ se usan para escribir código que la computadora puede interpretar.</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>Proyecto de Introducción a la Programación - 2025</p>
+  </footer>
+
+</body>
+</html>

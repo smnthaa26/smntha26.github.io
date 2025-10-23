@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introducción a la Programación</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #348234, #348234);
+      color: #fff;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 3em;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: rgba(0, 0, 0, 0.3);
+      border-radius: 12px;
+      padding: 20px;
+      width: 300px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card i {
+      font-size: 2.5em;
+      margin-bottom: 15px;
+      color: #f1c40f;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .card p {
+      color: #ddd;
+      font-size: 0.95em;
+      line-height: 1.4em;
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Introducción a la Programación</h1>
+
+  <div class="container">
+    <div class="card">
+      <i class="fas fa-laptop-code"></i>
+      <h3>¿Qué es la programación?</h3>
+      <p>La programación es el proceso de crear instrucciones que una computadora puede entender y ejecutar para realizar tareas específicas.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-code"></i>
+      <h3>Lenguajes de programación</h3>
+      <p>Existen muchos lenguajes como Python, JavaScript, C++, entre otros. Cada uno tiene sus propias características y usos.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-brain"></i>
+      <h3>Lógica de programación</h3>
+      <p>Es el conjunto de reglas y pasos que usamos para resolver problemas de forma ordenada usando código.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-rocket"></i>
+      <h3>¿Por dónde empezar?</h3>
+      <p>Empieza con conceptos básicos, practica con ejercicios sencillos y avanza gradualmente a proyectos más complejos.</p>
+</body>
+</html>

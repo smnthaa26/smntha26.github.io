@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicios</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #348234, #348234);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    #titulo {
+      font-size: 36px;
+      background-color: rgba(0, 0, 0, 0.3);
+      padding: 15px;
+      width: 600px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      border-radius: 10px;
+      text-align: center;
+      margin: 30px auto;
+      color: #fff;
+      backdrop-filter: blur(10px);
+    }
+
+    .tarjeta {
+      background-color: rgba(0, 0, 0, 0.3);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      border-radius: 15px;
+      padding: 20px;
+      width: 80%;
+      margin: 20px auto;
+      transition: 0.3s ease;
+      backdrop-filter: blur(10px);
+    }
+
+    .tarjeta:hover {
+      transform: translateY(-5px);
+    }
+
+    .tarjeta h2 {
+      margin-top: 0;
+      color: #f1c40f;
+    }
+
+    .tarjeta p {
+      color: #ddd;
+    }
+
+    h3 {
+      color: #fff;
+    }
+
+    pre {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 10px;
+      border-radius: 8px;
+      overflow-x: auto;
+      box-shadow: inset 0 0 5px rgba(0,0,0,0.2);
+      color: #f1f1f1;
+      font-size: 0.95rem;
+    }
+
+    code {
+      color: #f1c40f;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+
+<div id="titulo">Ejercicios Básicos</div>
+
+<!-- EJERCICIO 1 -->
+<div class="tarjeta">
+  <h2>Ejercicio 1: Hola Mundo</h2>
+  <p><strong>¿Qué hace?</strong> Muestra en pantalla el mensaje "Hola Mundo".</p>
+  
+  <h3>🔹 PHP</h3>
+  <pre><code>&lt;?php
+echo "Hola Mundo";
+?&gt;</code></pre>
+
+  <h3>🔹 PSeInt</h3>
+  <pre><code>Proceso HolaMundo
+  Escribir "Hola Mundo"
+FinProceso</code></pre>
+</div>
+
+<!-- EJERCICIO 2 -->
+<div class="tarjeta">
+  <h2>Ejercicio 2: Variables</h2>
+  <p><strong>¿Qué hace?</strong> Declara una variable y muestra su valor.</p>
+
+  <h3>🔹 PHP</h3>
+  <pre><code>&lt;?php
+$nombre = "Ana";
+echo "Hola, " . $nombre;
+?&gt;</code></pre>
+
+  <h3>🔹 PSeInt</h3>
+  <pre><code>Proceso Variable
+  Definir nombre Como Cadena
+  nombre &lt;- "Ana"
+  Escribir "Hola, ", nombre
+FinProceso</code></pre>
+</div>
+
+<!-- EJERCICIO 3 -->
+<div class="tarjeta">
+  <h2>Ejercicio 3: Condicional</h2>
+  <p><strong>¿Qué hace?</strong> Verifica si un número es mayor que 10.</p>
+
+  <h3>🔹 PHP</h3>
+  <pre><code>&lt;?php
+$numero = 12;
+if ($numero &gt; 10) {
+  echo "Es mayor que 10";
+}
+?&gt;</code></pre>
+
+  <h3>🔹 PSeInt</h3>
+  <pre><code>Proceso Condicional
+  Definir numero Como Entero
+  numero &lt;- 12
+  Si numero &gt; 10 Entonces
+    Escribir "Es mayor que 10"
+  FinSi
+FinProceso</code></pre>
+</div>
+
+<!-- EJERCICIO 4 -->
+<div class="tarjeta">
+  <h2>Ejercicio 4: Bucle</h2>
+  <p><strong>¿Qué hace?</strong> Muestra los números del 1 al 5.</p>
+
+  <h3>🔹 PHP</h3>
+  <pre><code>&lt;?php
+for ($i = 1; $i &lt;= 5; $i++) {
+  echo $i . " ";
+}
+?&gt;</code></pre>
+
+  <h3>🔹 PSeInt</h3>
+  <pre><code>Proceso Bucle
+  Para i &lt;- 1 Hasta 5 Con Paso 1
+    Escribir i
+  FinPara
+FinProceso</code></pre>
+</div>
+
+<!-- EJERCICIO 5 -->
+<div class="tarjeta">
+  <h2>Ejercicio 5: Función Suma</h2>
+  <p><strong>¿Qué hace?</strong> Crea una función que suma dos números.</p>
+
+  <h3>🔹 PHP</h3>
+  <pre><code>&lt;?php
+function sumar($a, $b) {
+  return $a + $b;
+}
+echo sumar(3, 4);
+?&gt;</code></pre>
+
+  <h3>🔹 PSeInt</h3>
+  <pre><code>Proceso Suma
+  Escribir sumar(3, 4)
+
+Funcion sumar(a, b)
+  Definir resultado Como Entero
+  resultado &lt;- a + b
+  Retornar resultado
+FinFuncion
+FinProceso</code></pre>
+</div>
+
+</body>
+</html>
